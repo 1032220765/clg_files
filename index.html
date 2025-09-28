@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Hello Mahesh</title>
+  <style>
+
+    html, body { height: 100%; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: radial-gradient(1200px 600px at 10% 10%, #ffd194 0%, transparent 25%),
+                  radial-gradient(900px 500px at 90% 90%, #c3cfff 0%, transparent 25%),
+                  linear-gradient(135deg, #7dd3fc 0%, #7c83fd 50%, #c77df0 100%);
+      color: #0b1020;
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+      text-align: center;
+    }
+
+   
+    .greeting {
+      font-weight: 900;
+      font-size: clamp(2.5rem, 9vw, 7rem);
+      margin: 0;
+      line-height: 1;
+      padding: 0.5rem 1.25rem;
+      border-radius: 16px;
+      background: rgba(255, 255, 255, 0.18);
+      box-shadow: 0 10px 30px rgba(12, 20, 40, 0.18);
+      backdrop-filter: blur(6px);
+      -webkit-backdrop-filter: blur(6px);
+      color: #061226;
+      letter-spacing: -0.02em;
+      text-shadow: 0 8px 18px rgba(255,255,255,0.06);
+    }
+
+    @media (max-width: 420px) {
+      .greeting { padding: 0.25rem 0.6rem; }
+    }
+  </style>
+</head>
+<body>
+  <h1 class="greeting" role="heading" aria-level="1">Hello Mahesh</h1>
+</body>
+</html>
